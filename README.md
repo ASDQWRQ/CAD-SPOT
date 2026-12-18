@@ -1,5 +1,10 @@
 # CAD-SPOT 2.3.0
 
+**Study companion:** [download the study-r1 replay](https://github.com/ASDQWRQ/CAD-SPOT/releases/tag/study-r1)
+or follow the [three-command instructions](Revision_20261218/README.md).
+This adds section summaries, spatial-mode comparisons and depth-noise tests.
+The core algorithm and the original v2.3.0 archive are unchanged.
+
 Composition-Aware Decomposition for Spatial Prioritization of Transcriptomic
 coordinates: an auditable workflow connecting declared scores, composition/model
 sensitivities, spatial uncertainty and physical-coordinate priorities.

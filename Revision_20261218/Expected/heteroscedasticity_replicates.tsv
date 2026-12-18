@@ -1,0 +1,641 @@
+scenario	replicate	seed	method	rho	selection_fraction	average_precision	interpretation
+homoscedastic_no_program	0	20261218	score_residual_spearman	-0.028026753789668353	0.03133333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	0	20261218	pearson_of_OLS_residuals	-0.023183683858170857			association comparator only
+homoscedastic_no_program	0	20261218	partial_spearman	-0.022120719308870957	0.028666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	0	20261218	spline_score_residual_spearman	-0.03006297158354293	0.03266666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	1	20261219	score_residual_spearman	-0.011116676940745307	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	1	20261219	pearson_of_OLS_residuals	-0.008744455422580002			association comparator only
+homoscedastic_no_program	1	20261219	partial_spearman	-0.004262846703630384	0.027333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	1	20261219	spline_score_residual_spearman	-0.011171980076435589	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	2	20261220	score_residual_spearman	0.00017137429838857707	0.028666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	2	20261220	pearson_of_OLS_residuals	0.019084610699189552			association comparator only
+homoscedastic_no_program	2	20261220	partial_spearman	0.029824451970216596	0.030666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	2	20261220	spline_score_residual_spearman	-0.002317736141216063	0.029333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	3	20261221	score_residual_spearman	0.045596567820696814	0.03133333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	3	20261221	pearson_of_OLS_residuals	0.0339859260212901			association comparator only
+homoscedastic_no_program	3	20261221	partial_spearman	0.05686829829558372	0.028666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	3	20261221	spline_score_residual_spearman	0.04563340694818087	0.03266666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	4	20261222	score_residual_spearman	0.025599723377654832	0.028		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	4	20261222	pearson_of_OLS_residuals	0.02418768254626591			association comparator only
+homoscedastic_no_program	4	20261222	partial_spearman	0.03227733449543081	0.029333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	4	20261222	spline_score_residual_spearman	0.026567898030176902	0.02666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	5	20261223	score_residual_spearman	0.014893930175080079	0.032		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	5	20261223	pearson_of_OLS_residuals	0.012796294304208653			association comparator only
+homoscedastic_no_program	5	20261223	partial_spearman	0.03782407111878082	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	5	20261223	spline_score_residual_spearman	0.01675112211160983	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	6	20261224	score_residual_spearman	0.009786166127184947	0.027333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	6	20261224	pearson_of_OLS_residuals	0.008714268206042552			association comparator only
+homoscedastic_no_program	6	20261224	partial_spearman	0.015545556305170469	0.03133333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	6	20261224	spline_score_residual_spearman	0.011373338388150396	0.02666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	7	20261225	score_residual_spearman	0.02335715526984679	0.036		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	7	20261225	pearson_of_OLS_residuals	0.027074599835737928			association comparator only
+homoscedastic_no_program	7	20261225	partial_spearman	0.05143812159321191	0.034666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	7	20261225	spline_score_residual_spearman	0.023951868423052636	0.034666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	8	20261226	score_residual_spearman	0.003539475350877934	0.03133333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	8	20261226	pearson_of_OLS_residuals	-0.0019233811607003214			association comparator only
+homoscedastic_no_program	8	20261226	partial_spearman	0.011809098400458176	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	8	20261226	spline_score_residual_spearman	0.0012169818742141666	0.030666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	9	20261227	score_residual_spearman	0.01301722889654618	0.03266666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	9	20261227	pearson_of_OLS_residuals	-0.005630759621780927			association comparator only
+homoscedastic_no_program	9	20261227	partial_spearman	0.013332157275197817	0.03266666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	9	20261227	spline_score_residual_spearman	0.011062906250180556	0.030666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	10	20261228	score_residual_spearman	0.01711745116331163	0.025333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	10	20261228	pearson_of_OLS_residuals	0.017956457984471638			association comparator only
+homoscedastic_no_program	10	20261228	partial_spearman	0.018615324044825864	0.025333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	10	20261228	spline_score_residual_spearman	0.01687006616447385	0.02666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	11	20261229	score_residual_spearman	-0.017285294793464353	0.03266666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	11	20261229	pearson_of_OLS_residuals	-0.029852917472607522			association comparator only
+homoscedastic_no_program	11	20261229	partial_spearman	-0.015767898737384656	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	11	20261229	spline_score_residual_spearman	-0.015397123287610351	0.030666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	12	20261230	score_residual_spearman	0.018020800898133734	0.028		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	12	20261230	pearson_of_OLS_residuals	0.02856878379445528			association comparator only
+homoscedastic_no_program	12	20261230	partial_spearman	0.03467062318364634	0.034		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	12	20261230	spline_score_residual_spearman	0.01926896856398603	0.028666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	13	20261231	score_residual_spearman	0.021004094668486517	0.027333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	13	20261231	pearson_of_OLS_residuals	0.007813644801056018			association comparator only
+homoscedastic_no_program	13	20261231	partial_spearman	0.025971327683375598	0.029333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	13	20261231	spline_score_residual_spearman	0.023716056762691895	0.027333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	14	20261232	score_residual_spearman	0.0002514312228583213	0.034		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	14	20261232	pearson_of_OLS_residuals	0.00432762437736437			association comparator only
+homoscedastic_no_program	14	20261232	partial_spearman	0.01948799116661492	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	14	20261232	spline_score_residual_spearman	-0.0024891673285188133	0.035333333333333335		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	15	20261233	score_residual_spearman	-0.008143690730529214	0.03333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	15	20261233	pearson_of_OLS_residuals	0.0006479211253480819			association comparator only
+homoscedastic_no_program	15	20261233	partial_spearman	0.0005535034709237074	0.03266666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	15	20261233	spline_score_residual_spearman	-0.011243631663836295	0.034666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	16	20261234	score_residual_spearman	0.007624504722002099	0.034		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	16	20261234	pearson_of_OLS_residuals	-0.0019269098196182887			association comparator only
+homoscedastic_no_program	16	20261234	partial_spearman	0.01846780305474671	0.03666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	16	20261234	spline_score_residual_spearman	0.00642395307731248	0.034666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	17	20261235	score_residual_spearman	0.017911687960750204	0.029333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	17	20261235	pearson_of_OLS_residuals	0.022235385538443488			association comparator only
+homoscedastic_no_program	17	20261235	partial_spearman	0.031072493267381776	0.027333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	17	20261235	spline_score_residual_spearman	0.019229128546279353	0.028		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	18	20261236	score_residual_spearman	0.026447506865558607	0.034666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	18	20261236	pearson_of_OLS_residuals	0.015102876426654255			association comparator only
+homoscedastic_no_program	18	20261236	partial_spearman	0.027583863822019793	0.034		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	18	20261236	spline_score_residual_spearman	0.026804893691063862	0.03666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	19	20261237	score_residual_spearman	-0.04572033320903699	0.03666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	19	20261237	pearson_of_OLS_residuals	-0.05768729173656861			association comparator only
+homoscedastic_no_program	19	20261237	partial_spearman	-0.050472712566980014	0.03866666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	19	20261237	spline_score_residual_spearman	-0.045835316371251725	0.037333333333333336		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	20	20261238	score_residual_spearman	0.01390810929249302	0.03266666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	20	20261238	pearson_of_OLS_residuals	0.020564483493212708			association comparator only
+homoscedastic_no_program	20	20261238	partial_spearman	0.02648664485382845	0.029333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	20	20261238	spline_score_residual_spearman	0.014332973481321547	0.03333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	21	20261239	score_residual_spearman	-0.030122676498967337	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	21	20261239	pearson_of_OLS_residuals	-0.032674176483190556			association comparator only
+homoscedastic_no_program	21	20261239	partial_spearman	-0.016492458481667985	0.03333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	21	20261239	spline_score_residual_spearman	-0.0316091020484898	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	22	20261240	score_residual_spearman	-0.027621814943028865	0.025333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	22	20261240	pearson_of_OLS_residuals	-0.018532626774358362			association comparator only
+homoscedastic_no_program	22	20261240	partial_spearman	-0.01284431029846899	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	22	20261240	spline_score_residual_spearman	-0.025710766982563107	0.024666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	23	20261241	score_residual_spearman	-0.01046683842970597	0.024666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	23	20261241	pearson_of_OLS_residuals	-0.013068207804883731			association comparator only
+homoscedastic_no_program	23	20261241	partial_spearman	-0.01215023444589317	0.026		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	23	20261241	spline_score_residual_spearman	-0.0067773007899114635	0.026		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	24	20261242	score_residual_spearman	0.022738392328174373	0.029333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	24	20261242	pearson_of_OLS_residuals	0.02151861525002631			association comparator only
+homoscedastic_no_program	24	20261242	partial_spearman	0.004526677012966609	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	24	20261242	spline_score_residual_spearman	0.023652191845418603	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	25	20261243	score_residual_spearman	0.01170130297835688	0.028		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	25	20261243	pearson_of_OLS_residuals	0.021414067617500504			association comparator only
+homoscedastic_no_program	25	20261243	partial_spearman	0.034132357552269225	0.03266666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	25	20261243	spline_score_residual_spearman	0.012662942516863342	0.029333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	26	20261244	score_residual_spearman	0.024615609162492964	0.028		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	26	20261244	pearson_of_OLS_residuals	0.022848896826202118			association comparator only
+homoscedastic_no_program	26	20261244	partial_spearman	0.029852072999915897	0.027333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	26	20261244	spline_score_residual_spearman	0.02462593805597247	0.03266666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	27	20261245	score_residual_spearman	0.021116233384992616	0.032		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	27	20261245	pearson_of_OLS_residuals	0.015326801385863727			association comparator only
+homoscedastic_no_program	27	20261245	partial_spearman	0.03132768536216518	0.032		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	27	20261245	spline_score_residual_spearman	0.018223773432788193	0.03133333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	28	20261246	score_residual_spearman	0.025285796127020504	0.027333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	28	20261246	pearson_of_OLS_residuals	0.02583669092417283			association comparator only
+homoscedastic_no_program	28	20261246	partial_spearman	0.03033789735475451	0.030666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	28	20261246	spline_score_residual_spearman	0.023783221236987222	0.029333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	29	20261247	score_residual_spearman	-0.023244895664398073	0.03866666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	29	20261247	pearson_of_OLS_residuals	-0.020349924393145077			association comparator only
+homoscedastic_no_program	29	20261247	partial_spearman	-0.0021274972463749347	0.029333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	29	20261247	spline_score_residual_spearman	-0.025805039024461796	0.038		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	30	20261248	score_residual_spearman	0.025261885005282227	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	30	20261248	pearson_of_OLS_residuals	0.03014017067748803			association comparator only
+homoscedastic_no_program	30	20261248	partial_spearman	-0.0013373376228047213	0.032		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	30	20261248	spline_score_residual_spearman	0.02652737178994302	0.029333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	31	20261249	score_residual_spearman	-0.002942145307620137	0.03133333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	31	20261249	pearson_of_OLS_residuals	0.005416558841376634			association comparator only
+homoscedastic_no_program	31	20261249	partial_spearman	-0.0022483958041614152	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	31	20261249	spline_score_residual_spearman	-0.005047582687814528	0.03133333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	32	20261250	score_residual_spearman	5.848180376969056e-05	0.028666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	32	20261250	pearson_of_OLS_residuals	0.004023689815008094			association comparator only
+homoscedastic_no_program	32	20261250	partial_spearman	0.016275030379550397	0.02666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	32	20261250	spline_score_residual_spearman	0.0014927366634385174	0.028		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	33	20261251	score_residual_spearman	-0.0007208323203699203	0.035333333333333335		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	33	20261251	pearson_of_OLS_residuals	-0.006568046791879082			association comparator only
+homoscedastic_no_program	33	20261251	partial_spearman	-0.00333612628044958	0.032		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	33	20261251	spline_score_residual_spearman	0.0011273107232492104	0.035333333333333335		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	34	20261252	score_residual_spearman	0.011018721341653931	0.028666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	34	20261252	pearson_of_OLS_residuals	0.02196333746296721			association comparator only
+homoscedastic_no_program	34	20261252	partial_spearman	0.02624814933443625	0.030666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	34	20261252	spline_score_residual_spearman	0.006263160116960053	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	35	20261253	score_residual_spearman	-0.003734611437605084	0.03133333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	35	20261253	pearson_of_OLS_residuals	0.002673581735386507			association comparator only
+homoscedastic_no_program	35	20261253	partial_spearman	-0.005644814757426079	0.026		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	35	20261253	spline_score_residual_spearman	-0.0061899298621910515	0.03133333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	36	20261254	score_residual_spearman	-0.019324719699875422	0.030666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	36	20261254	pearson_of_OLS_residuals	-0.03321585107553817			association comparator only
+homoscedastic_no_program	36	20261254	partial_spearman	-0.0052317361511195395	0.024		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	36	20261254	spline_score_residual_spearman	-0.021063095583598042	0.03133333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	37	20261255	score_residual_spearman	0.005168564074917367	0.03133333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	37	20261255	pearson_of_OLS_residuals	0.004094086478753017			association comparator only
+homoscedastic_no_program	37	20261255	partial_spearman	-0.002359180812538251	0.030666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	37	20261255	spline_score_residual_spearman	0.010530834902593291	0.03333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	38	20261256	score_residual_spearman	0.013594274486344217	0.027333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	38	20261256	pearson_of_OLS_residuals	0.01992695958565595			association comparator only
+homoscedastic_no_program	38	20261256	partial_spearman	0.01367448441417427	0.035333333333333335		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	38	20261256	spline_score_residual_spearman	0.017077525812233697	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	39	20261257	score_residual_spearman	-0.0073503783779459465	0.032		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	39	20261257	pearson_of_OLS_residuals	-0.011982285514744269			association comparator only
+homoscedastic_no_program	39	20261257	partial_spearman	0.0030534022871907545	0.027333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+homoscedastic_no_program	39	20261257	spline_score_residual_spearman	-0.00584418748630555	0.03266666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	0	20261218	score_residual_spearman	-0.01946478020656898	0.019333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	0	20261218	pearson_of_OLS_residuals	-0.004678784740866479			association comparator only
+heteroscedastic_no_program	0	20261218	partial_spearman	0.037434526484979046	0.02666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	0	20261218	spline_score_residual_spearman	-0.024763858117270273	0.020666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	1	20261219	score_residual_spearman	-0.008749923888855062	0.015333333333333332		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	1	20261219	pearson_of_OLS_residuals	-0.0067426355993172316			association comparator only
+heteroscedastic_no_program	1	20261219	partial_spearman	0.020873833407941998	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	1	20261219	spline_score_residual_spearman	-0.01594847642154508	0.016		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	2	20261220	score_residual_spearman	-0.012279628568723808	0.01		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	2	20261220	pearson_of_OLS_residuals	0.046020598932857405			association comparator only
+heteroscedastic_no_program	2	20261220	partial_spearman	0.0438519977678873	0.032		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	2	20261220	spline_score_residual_spearman	-0.014506193113863608	0.010666666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	3	20261221	score_residual_spearman	0.049144313397472626	0.018666666666666668		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	3	20261221	pearson_of_OLS_residuals	0.03251877806259752			association comparator only
+heteroscedastic_no_program	3	20261221	partial_spearman	0.06530362260719044	0.03866666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	3	20261221	spline_score_residual_spearman	0.054176724522988676	0.019333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	4	20261222	score_residual_spearman	0.026244911219960546	0.024		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	4	20261222	pearson_of_OLS_residuals	-0.005260679367165505			association comparator only
+heteroscedastic_no_program	4	20261222	partial_spearman	0.03942717571071302	0.034666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	4	20261222	spline_score_residual_spearman	0.02618509608226493	0.020666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	5	20261223	score_residual_spearman	0.002059741359885049	0.022		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	5	20261223	pearson_of_OLS_residuals	-0.01673259966988546			association comparator only
+heteroscedastic_no_program	5	20261223	partial_spearman	0.05691107369337597	0.034666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	5	20261223	spline_score_residual_spearman	0.001318709919426631	0.023333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	6	20261224	score_residual_spearman	-0.012166728962990652	0.016666666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	6	20261224	pearson_of_OLS_residuals	-0.03195375195061344			association comparator only
+heteroscedastic_no_program	6	20261224	partial_spearman	0.007322551282349493	0.028		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	6	20261224	spline_score_residual_spearman	-0.008385081060036027	0.015333333333333332		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	7	20261225	score_residual_spearman	0.013847903043512466	0.026		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	7	20261225	pearson_of_OLS_residuals	-0.030787660605762296			association comparator only
+heteroscedastic_no_program	7	20261225	partial_spearman	0.06120932841544769	0.032		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	7	20261225	spline_score_residual_spearman	0.016584686482082882	0.022		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	8	20261226	score_residual_spearman	0.006578954035090683	0.018		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	8	20261226	pearson_of_OLS_residuals	0.008025356029389119			association comparator only
+heteroscedastic_no_program	8	20261226	partial_spearman	0.043459339230126307	0.030666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	8	20261226	spline_score_residual_spearman	0.008093699597199822	0.02266666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	9	20261227	score_residual_spearman	0.01993146485842883	0.018666666666666668		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	9	20261227	pearson_of_OLS_residuals	-0.01557504541629638			association comparator only
+heteroscedastic_no_program	9	20261227	partial_spearman	0.039331757311514066	0.029333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	9	20261227	spline_score_residual_spearman	0.022587764705673204	0.018666666666666668		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	10	20261228	score_residual_spearman	0.020834441259751674	0.019333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	10	20261228	pearson_of_OLS_residuals	0.0349794188361956			association comparator only
+heteroscedastic_no_program	10	20261228	partial_spearman	0.06071072155487215	0.030666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	10	20261228	spline_score_residual_spearman	0.021129186279638352	0.018666666666666668		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	11	20261229	score_residual_spearman	-0.02213335028148902	0.025333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	11	20261229	pearson_of_OLS_residuals	-0.0466784428222449			association comparator only
+heteroscedastic_no_program	11	20261229	partial_spearman	0.013731046604437965	0.03133333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	11	20261229	spline_score_residual_spearman	-0.020996396887287508	0.025333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	12	20261230	score_residual_spearman	0.012455845535931351	0.014666666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	12	20261230	pearson_of_OLS_residuals	0.061894118866055815			association comparator only
+heteroscedastic_no_program	12	20261230	partial_spearman	0.07291030486680901	0.028		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	12	20261230	spline_score_residual_spearman	0.012395518398008178	0.014		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	13	20261231	score_residual_spearman	0.006796952354201047	0.012		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	13	20261231	pearson_of_OLS_residuals	-0.02725983984952042			association comparator only
+heteroscedastic_no_program	13	20261231	partial_spearman	0.02297296220272591	0.026		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	13	20261231	spline_score_residual_spearman	0.01208548448243755	0.014		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	14	20261232	score_residual_spearman	-0.0007126260945004865	0.012		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	14	20261232	pearson_of_OLS_residuals	-0.03369383312402918			association comparator only
+heteroscedastic_no_program	14	20261232	partial_spearman	0.015488509337229612	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	14	20261232	spline_score_residual_spearman	-0.002388715728318102	0.014		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	15	20261233	score_residual_spearman	-0.019193437863750162	0.026		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	15	20261233	pearson_of_OLS_residuals	-0.03350885580850449			association comparator only
+heteroscedastic_no_program	15	20261233	partial_spearman	0.03069999147113014	0.030666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	15	20261233	spline_score_residual_spearman	-0.024849824377699725	0.019333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	16	20261234	score_residual_spearman	0.004515756673669633	0.026		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	16	20261234	pearson_of_OLS_residuals	-0.009889042112118286			association comparator only
+heteroscedastic_no_program	16	20261234	partial_spearman	0.07014953265599858	0.03333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	16	20261234	spline_score_residual_spearman	0.006510090004484447	0.027333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	17	20261235	score_residual_spearman	0.030263761006116007	0.02		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	17	20261235	pearson_of_OLS_residuals	0.01946202531509776			association comparator only
+heteroscedastic_no_program	17	20261235	partial_spearman	0.03527290763132611	0.02666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	17	20261235	spline_score_residual_spearman	0.029079237812994582	0.02		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	18	20261236	score_residual_spearman	0.022104045379575728	0.015333333333333332		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	18	20261236	pearson_of_OLS_residuals	0.016702519096574105			association comparator only
+heteroscedastic_no_program	18	20261236	partial_spearman	0.07538489673098808	0.034		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	18	20261236	spline_score_residual_spearman	0.019172609410048627	0.016		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	19	20261237	score_residual_spearman	-0.05293156841403041	0.019333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	19	20261237	pearson_of_OLS_residuals	-0.06880257832003776			association comparator only
+heteroscedastic_no_program	19	20261237	partial_spearman	-0.020798029620381048	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	19	20261237	spline_score_residual_spearman	-0.0545185166748963	0.02		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	20	20261238	score_residual_spearman	0.010025046233353882	0.014666666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	20	20261238	pearson_of_OLS_residuals	0.05735280238479369			association comparator only
+heteroscedastic_no_program	20	20261238	partial_spearman	0.05121226917349192	0.028		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	20	20261238	spline_score_residual_spearman	0.012177857856825715	0.014666666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	21	20261239	score_residual_spearman	-0.019655628291390354	0.013333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	21	20261239	pearson_of_OLS_residuals	-0.050617326449988266			association comparator only
+heteroscedastic_no_program	21	20261239	partial_spearman	0.020673139577369513	0.026		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	21	20261239	spline_score_residual_spearman	-0.021856418602852715	0.016		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	22	20261240	score_residual_spearman	-0.03318499608222048	0.026		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	22	20261240	pearson_of_OLS_residuals	-0.08065202252324517			association comparator only
+heteroscedastic_no_program	22	20261240	partial_spearman	-0.006957594037621374	0.032		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	22	20261240	spline_score_residual_spearman	-0.03388838128372502	0.02266666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	23	20261241	score_residual_spearman	-0.00303822357254381	0.019333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	23	20261241	pearson_of_OLS_residuals	-0.039496122091575256			association comparator only
+heteroscedastic_no_program	23	20261241	partial_spearman	0.028995100352113647	0.028666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	23	20261241	spline_score_residual_spearman	-0.0012040858684826082	0.018666666666666668		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	24	20261242	score_residual_spearman	0.04470949542644242	0.013333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	24	20261242	pearson_of_OLS_residuals	0.09089520883792042			association comparator only
+heteroscedastic_no_program	24	20261242	partial_spearman	0.06784612300034394	0.03266666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	24	20261242	spline_score_residual_spearman	0.047948337754816786	0.014666666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	25	20261243	score_residual_spearman	0.022153165401406844	0.015333333333333332		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	25	20261243	pearson_of_OLS_residuals	0.06388162144370761			association comparator only
+heteroscedastic_no_program	25	20261243	partial_spearman	0.04930178599348003	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	25	20261243	spline_score_residual_spearman	0.022649247399665513	0.017333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	26	20261244	score_residual_spearman	0.01758918115074718	0.021333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	26	20261244	pearson_of_OLS_residuals	-0.00250367353160523			association comparator only
+heteroscedastic_no_program	26	20261244	partial_spearman	0.06608680656233842	0.028		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	26	20261244	spline_score_residual_spearman	0.01892975063544473	0.022		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	27	20261245	score_residual_spearman	-0.00647063398694844	0.020666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	27	20261245	pearson_of_OLS_residuals	-0.047748702903261546			association comparator only
+heteroscedastic_no_program	27	20261245	partial_spearman	0.030302641529171087	0.035333333333333335		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	27	20261245	spline_score_residual_spearman	-0.007146154287179684	0.019333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	28	20261246	score_residual_spearman	-0.0011599151821845254	0.016666666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	28	20261246	pearson_of_OLS_residuals	0.022976862542930843			association comparator only
+heteroscedastic_no_program	28	20261246	partial_spearman	0.0558402470817738	0.03266666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	28	20261246	spline_score_residual_spearman	-0.004411664182961859	0.016		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	29	20261247	score_residual_spearman	-0.00893637730505658	0.021333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	29	20261247	pearson_of_OLS_residuals	0.027549650047449793			association comparator only
+heteroscedastic_no_program	29	20261247	partial_spearman	0.04832708226174995	0.020666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	29	20261247	spline_score_residual_spearman	-0.004353025934678193	0.023333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	30	20261248	score_residual_spearman	0.007625034500015335	0.018		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	30	20261248	pearson_of_OLS_residuals	0.01174224409421621			association comparator only
+heteroscedastic_no_program	30	20261248	partial_spearman	0.04350190573878721	0.027333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	30	20261248	spline_score_residual_spearman	0.008738976328433925	0.019333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	31	20261249	score_residual_spearman	-0.0016674851855489716	0.017333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	31	20261249	pearson_of_OLS_residuals	-0.015049876906530585			association comparator only
+heteroscedastic_no_program	31	20261249	partial_spearman	0.0014129222918416481	0.03		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	31	20261249	spline_score_residual_spearman	-0.006579882035503128	0.018666666666666668		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	32	20261250	score_residual_spearman	-0.005258075225811212	0.020666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	32	20261250	pearson_of_OLS_residuals	-0.03801414750985729			association comparator only
+heteroscedastic_no_program	32	20261250	partial_spearman	0.028282703602451085	0.02666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	32	20261250	spline_score_residual_spearman	-0.010270280120124499	0.02		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	33	20261251	score_residual_spearman	0.0002994774664344295	0.018666666666666668		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	33	20261251	pearson_of_OLS_residuals	-0.03234799787768104			association comparator only
+heteroscedastic_no_program	33	20261251	partial_spearman	0.021777202193030552	0.032		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	33	20261251	spline_score_residual_spearman	5.385957949314644e-05	0.021333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	34	20261252	score_residual_spearman	0.014134104059601808	0.019333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	34	20261252	pearson_of_OLS_residuals	0.10490570362848295			association comparator only
+heteroscedastic_no_program	34	20261252	partial_spearman	0.11581756183745548	0.034666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	34	20261252	spline_score_residual_spearman	0.012020904898179956	0.018		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	35	20261253	score_residual_spearman	-0.010241000107111159	0.018		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	35	20261253	pearson_of_OLS_residuals	0.00021516712790131445			association comparator only
+heteroscedastic_no_program	35	20261253	partial_spearman	0.02106093342267803	0.03266666666666666		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	35	20261253	spline_score_residual_spearman	-0.009843666597185155	0.018666666666666668		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	36	20261254	score_residual_spearman	-0.011109587159816517	0.020666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	36	20261254	pearson_of_OLS_residuals	-0.0032996118215312866			association comparator only
+heteroscedastic_no_program	36	20261254	partial_spearman	0.04124385812135676	0.024		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	36	20261254	spline_score_residual_spearman	-0.013419966853318602	0.021333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	37	20261255	score_residual_spearman	0.009986443549530467	0.015333333333333332		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	37	20261255	pearson_of_OLS_residuals	0.017529986160816066			association comparator only
+heteroscedastic_no_program	37	20261255	partial_spearman	0.04183508436998641	0.027333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	37	20261255	spline_score_residual_spearman	0.016319196586309596	0.015333333333333332		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	38	20261256	score_residual_spearman	0.02212289338795262	0.018666666666666668		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	38	20261256	pearson_of_OLS_residuals	0.05867022836036885			association comparator only
+heteroscedastic_no_program	38	20261256	partial_spearman	0.03888074744300369	0.029333333333333333		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	38	20261256	spline_score_residual_spearman	0.023646741176329412	0.018		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	39	20261257	score_residual_spearman	-0.010656488291772575	0.020666666666666667		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	39	20261257	pearson_of_OLS_residuals	-0.03126163763783804			association comparator only
+heteroscedastic_no_program	39	20261257	partial_spearman	0.01861616087666584	0.034666666666666665		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_no_program	39	20261257	spline_score_residual_spearman	-0.011798017688007863	0.019333333333333334		generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	0	20261218	score_residual_spearman	0.10712504672224299	0.019333333333333334	0.5486734161154164	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	0	20261218	pearson_of_OLS_residuals	0.12200665811160395			association comparator only
+heteroscedastic_compact	0	20261218	partial_spearman	0.1838983312459826	0.042	0.6772081365171867	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	0	20261218	spline_score_residual_spearman	0.11362328605479381	0.018	0.4521114429736986	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	1	20261219	score_residual_spearman	0.10446569265141897	0.021333333333333333	0.47284837638949045	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	1	20261219	pearson_of_OLS_residuals	0.11551173919115951			association comparator only
+heteroscedastic_compact	1	20261219	partial_spearman	0.1588488673222777	0.04	0.6386626887168285	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	1	20261219	spline_score_residual_spearman	0.10950410911293741	0.021333333333333333	0.4007095819712949	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	2	20261220	score_residual_spearman	0.12303227868101275	0.016666666666666666	0.5219128933988745	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	2	20261220	pearson_of_OLS_residuals	0.16921514750012773			association comparator only
+heteroscedastic_compact	2	20261220	partial_spearman	0.20187811237815004	0.048	0.6874649409136357	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	2	20261220	spline_score_residual_spearman	0.13094256130780502	0.014666666666666666	0.44217403491613166	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	3	20261221	score_residual_spearman	0.16405659558070917	0.032	0.5481282160064699	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	3	20261221	pearson_of_OLS_residuals	0.15932154242027866			association comparator only
+heteroscedastic_compact	3	20261221	partial_spearman	0.19125529421030732	0.03933333333333333	0.6942403302109015	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	3	20261221	spline_score_residual_spearman	0.17364243095219153	0.028	0.42335258310591345	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	4	20261222	score_residual_spearman	0.13805165246740111	0.029333333333333333	0.5310259110016645	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	4	20261222	pearson_of_OLS_residuals	0.11214923103235264			association comparator only
+heteroscedastic_compact	4	20261222	partial_spearman	0.18491884398974487	0.04733333333333333	0.7645806721776822	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	4	20261222	spline_score_residual_spearman	0.1492778263457006	0.022	0.4393540826334018	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	5	20261223	score_residual_spearman	0.12075913989295108	0.026	0.5619864823514072	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	5	20261223	pearson_of_OLS_residuals	0.11107263151948119			association comparator only
+heteroscedastic_compact	5	20261223	partial_spearman	0.19125716769876874	0.046	0.6664264204652248	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	5	20261223	spline_score_residual_spearman	0.12486275771678121	0.024	0.4791743805031711	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	6	20261224	score_residual_spearman	0.11161051360467272	0.018666666666666668	0.45238374324241326	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	6	20261224	pearson_of_OLS_residuals	0.0842223604967919			association comparator only
+heteroscedastic_compact	6	20261224	partial_spearman	0.15347676936091012	0.04	0.5939384997330285	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	6	20261224	spline_score_residual_spearman	0.11691846618598498	0.017333333333333333	0.34358805466897013	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	7	20261225	score_residual_spearman	0.1506277256123225	0.034	0.5950803533300133	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	7	20261225	pearson_of_OLS_residuals	0.11462082485042027			association comparator only
+heteroscedastic_compact	7	20261225	partial_spearman	0.2387702339700218	0.04466666666666667	0.7621848526692205	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	7	20261225	spline_score_residual_spearman	0.16907796670131853	0.03	0.49673134765157856	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	8	20261226	score_residual_spearman	0.1258976310656138	0.023333333333333334	0.5512291468694039	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	8	20261226	pearson_of_OLS_residuals	0.12654508752742308			association comparator only
+heteroscedastic_compact	8	20261226	partial_spearman	0.19041424600292767	0.04666666666666667	0.7428260972403562	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	8	20261226	spline_score_residual_spearman	0.12828804635024285	0.02666666666666667	0.4680125603180458	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	9	20261227	score_residual_spearman	0.13024484010881782	0.02666666666666667	0.5049453322758577	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	9	20261227	pearson_of_OLS_residuals	0.09572494335541087			association comparator only
+heteroscedastic_compact	9	20261227	partial_spearman	0.17265462907411924	0.04	0.6881707320828113	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	9	20261227	spline_score_residual_spearman	0.1395248228999213	0.024666666666666667	0.44295151159209367	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	10	20261228	score_residual_spearman	0.15260535849127047	0.03	0.4775669356117139	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	10	20261228	pearson_of_OLS_residuals	0.1460106680392893			association comparator only
+heteroscedastic_compact	10	20261228	partial_spearman	0.21766333722705303	0.04533333333333334	0.763304870774347	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	10	20261228	spline_score_residual_spearman	0.1571736698549644	0.027333333333333334	0.40503504592770834	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	11	20261229	score_residual_spearman	0.10506722180765414	0.020666666666666667	0.5683020957570002	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	11	20261229	pearson_of_OLS_residuals	0.08693032590444012			association comparator only
+heteroscedastic_compact	11	20261229	partial_spearman	0.16117422474771534	0.04733333333333333	0.6729028176660783	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	11	20261229	spline_score_residual_spearman	0.11459958515537119	0.020666666666666667	0.48875374338213823	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	12	20261230	score_residual_spearman	0.13261605182935637	0.014666666666666666	0.5116831541815791	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	12	20261230	pearson_of_OLS_residuals	0.17994092029049918			association comparator only
+heteroscedastic_compact	12	20261230	partial_spearman	0.20312871484337033	0.04133333333333333	0.6405540730387436	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	12	20261230	spline_score_residual_spearman	0.13824329344146377	0.016	0.409281658070071	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	13	20261231	score_residual_spearman	0.12885601460267315	0.02	0.5563567456503075	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	13	20261231	pearson_of_OLS_residuals	0.09733941709025468			association comparator only
+heteroscedastic_compact	13	20261231	partial_spearman	0.18406577987899309	0.04133333333333333	0.7194760560117077	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	13	20261231	spline_score_residual_spearman	0.13841222151654292	0.020666666666666667	0.47041078776748746	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	14	20261232	score_residual_spearman	0.1265919922631077	0.026	0.5466053751386106	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	14	20261232	pearson_of_OLS_residuals	0.09061379652324554			association comparator only
+heteroscedastic_compact	14	20261232	partial_spearman	0.16515650209790966	0.044	0.7153546738792643	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	14	20261232	spline_score_residual_spearman	0.12040575662478074	0.020666666666666667	0.4255504328028332	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	15	20261233	score_residual_spearman	0.09290380662391406	0.029333333333333333	0.5347363879323781	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	15	20261233	pearson_of_OLS_residuals	0.07161590401980134			association comparator only
+heteroscedastic_compact	15	20261233	partial_spearman	0.17672693121382388	0.042666666666666665	0.7519475204011387	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	15	20261233	spline_score_residual_spearman	0.09467508918892854	0.026	0.421644669776647	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	16	20261234	score_residual_spearman	0.1351754129668502	0.032	0.5995539553988543	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	16	20261234	pearson_of_OLS_residuals	0.11014471505863078			association comparator only
+heteroscedastic_compact	16	20261234	partial_spearman	0.22131396840032563	0.04	0.7463385085905949	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	16	20261234	spline_score_residual_spearman	0.14114919339964152	0.03133333333333333	0.5006383298495712	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	17	20261235	score_residual_spearman	0.1656618122941388	0.029333333333333333	0.5135433188210461	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	17	20261235	pearson_of_OLS_residuals	0.14410717564322328			association comparator only
+heteroscedastic_compact	17	20261235	partial_spearman	0.20488749661756098	0.03866666666666667	0.7153493495223635	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	17	20261235	spline_score_residual_spearman	0.17092266085451593	0.02666666666666667	0.4536471023544116	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	18	20261236	score_residual_spearman	0.1472083463148206	0.023333333333333334	0.5603951932007482	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	18	20261236	pearson_of_OLS_residuals	0.1472864214663633			association comparator only
+heteroscedastic_compact	18	20261236	partial_spearman	0.23901475384282006	0.046	0.7565249483299312	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	18	20261236	spline_score_residual_spearman	0.1503134036948461	0.02266666666666667	0.46747563440789797	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	19	20261237	score_residual_spearman	0.06482811770138565	0.024	0.5528174860472839	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	19	20261237	pearson_of_OLS_residuals	0.06327262184087123			association comparator only
+heteroscedastic_compact	19	20261237	partial_spearman	0.14073305003152775	0.04066666666666666	0.7190231620470392	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	19	20261237	spline_score_residual_spearman	0.07614308450803757	0.023333333333333334	0.45333907408724194	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	20	20261238	score_residual_spearman	0.1255935064860029	0.016	0.4588631909420068	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	20	20261238	pearson_of_OLS_residuals	0.1611894316867233			association comparator only
+heteroscedastic_compact	20	20261238	partial_spearman	0.18242939800575034	0.04133333333333333	0.6276622394142811	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	20	20261238	spline_score_residual_spearman	0.13124043877352834	0.018	0.4028347159073423	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	21	20261239	score_residual_spearman	0.11134235348549044	0.026	0.5341075494284491	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	21	20261239	pearson_of_OLS_residuals	0.0804020487545178			association comparator only
+heteroscedastic_compact	21	20261239	partial_spearman	0.1868080960679485	0.04466666666666667	0.7393181621648706	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	21	20261239	spline_score_residual_spearman	0.1174287241905441	0.024	0.4587294223577222	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	22	20261240	score_residual_spearman	0.085446053976024	0.028	0.5644464071574857	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	22	20261240	pearson_of_OLS_residuals	0.05485740580362332			association comparator only
+heteroscedastic_compact	22	20261240	partial_spearman	0.1405121948038867	0.042	0.6872343818034967	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	22	20261240	spline_score_residual_spearman	0.09485511771338564	0.024666666666666667	0.4850519629930829	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	23	20261241	score_residual_spearman	0.1371096111598272	0.024	0.4823947425698682	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	23	20261241	pearson_of_OLS_residuals	0.07950721189826038			association comparator only
+heteroscedastic_compact	23	20261241	partial_spearman	0.18710550480704044	0.048	0.6351314557238453	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	23	20261241	spline_score_residual_spearman	0.14246232820547922	0.024666666666666667	0.3610752545044979	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	24	20261242	score_residual_spearman	0.16758068248030336	0.018666666666666668	0.5380299943637187	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	24	20261242	pearson_of_OLS_residuals	0.2103414330945517			association comparator only
+heteroscedastic_compact	24	20261242	partial_spearman	0.21466181322920413	0.042666666666666665	0.7196191054333126	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	24	20261242	spline_score_residual_spearman	0.17655280380124616	0.017333333333333333	0.4589611154600066	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	25	20261243	score_residual_spearman	0.14519536053127136	0.019333333333333334	0.4318455391612963	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	25	20261243	pearson_of_OLS_residuals	0.15623880433369297			association comparator only
+heteroscedastic_compact	25	20261243	partial_spearman	0.18529012717106944	0.044	0.5992267004564933	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	25	20261243	spline_score_residual_spearman	0.15281169102741826	0.020666666666666667	0.38767769730993196	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	26	20261244	score_residual_spearman	0.12476683234081438	0.030666666666666665	0.5476849263949608	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	26	20261244	pearson_of_OLS_residuals	0.11381879961407536			association comparator only
+heteroscedastic_compact	26	20261244	partial_spearman	0.1983844574667505	0.04	0.6497314743894252	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	26	20261244	spline_score_residual_spearman	0.13473743588330486	0.028666666666666667	0.45835762976508276	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	27	20261245	score_residual_spearman	0.1171707720758987	0.023333333333333334	0.550963828667931	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	27	20261245	pearson_of_OLS_residuals	0.09646759523408356			association comparator only
+heteroscedastic_compact	27	20261245	partial_spearman	0.18285916747174216	0.042666666666666665	0.7354185054255569	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	27	20261245	spline_score_residual_spearman	0.11680028302234803	0.020666666666666667	0.44462261811522164	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	28	20261246	score_residual_spearman	0.14181042391574397	0.023333333333333334	0.572179072957911	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	28	20261246	pearson_of_OLS_residuals	0.1491404233546203			association comparator only
+heteroscedastic_compact	28	20261246	partial_spearman	0.21466557383493048	0.044	0.7725239010885904	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	28	20261246	spline_score_residual_spearman	0.14155252513445563	0.021333333333333333	0.4957638874844913	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	29	20261247	score_residual_spearman	0.10430984191548531	0.022	0.5001616854428966	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	29	20261247	pearson_of_OLS_residuals	0.13716756215031237			association comparator only
+heteroscedastic_compact	29	20261247	partial_spearman	0.19138051098138617	0.03933333333333333	0.7090935029670453	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	29	20261247	spline_score_residual_spearman	0.11160110204493424	0.021333333333333333	0.42536781320492106	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	30	20261248	score_residual_spearman	0.14157668870075055	0.028666666666666667	0.4691830659035626	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	30	20261248	pearson_of_OLS_residuals	0.13677053876220888			association comparator only
+heteroscedastic_compact	30	20261248	partial_spearman	0.21189536394916247	0.042	0.6765973568409718	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	30	20261248	spline_score_residual_spearman	0.14568329319257475	0.028	0.3925667653317092	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	31	20261249	score_residual_spearman	0.11739471884209728	0.02666666666666667	0.49284536022526354	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	31	20261249	pearson_of_OLS_residuals	0.10890949931175359			association comparator only
+heteroscedastic_compact	31	20261249	partial_spearman	0.16968113925840314	0.03933333333333333	0.7200197164112817	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	31	20261249	spline_score_residual_spearman	0.127926403522846	0.024	0.4277547161584967	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	32	20261250	score_residual_spearman	0.128633386948172	0.028666666666666667	0.5472148671225038	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	32	20261250	pearson_of_OLS_residuals	0.09195187432955006			association comparator only
+heteroscedastic_compact	32	20261250	partial_spearman	0.18534853162346976	0.04133333333333333	0.696511967300013	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	32	20261250	spline_score_residual_spearman	0.1304516064229362	0.024	0.442801647671086	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	33	20261251	score_residual_spearman	0.11304267779674572	0.028	0.5265379959471681	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	33	20261251	pearson_of_OLS_residuals	0.0931510216650087			association comparator only
+heteroscedastic_compact	33	20261251	partial_spearman	0.18044009571348021	0.04733333333333333	0.7423867681243633	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	33	20261251	spline_score_residual_spearman	0.11913794806131027	0.024666666666666667	0.45416757527144697	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	34	20261252	score_residual_spearman	0.12318107519158898	0.019333333333333334	0.539494920828445	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	34	20261252	pearson_of_OLS_residuals	0.20821235594538096			association comparator only
+heteroscedastic_compact	34	20261252	partial_spearman	0.22861098148053582	0.04466666666666667	0.7499633928941458	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	34	20261252	spline_score_residual_spearman	0.12503967157318738	0.015333333333333332	0.460620938491197	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	35	20261253	score_residual_spearman	0.1250790991462663	0.021333333333333333	0.5190448368697399	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	35	20261253	pearson_of_OLS_residuals	0.11944601037442511			association comparator only
+heteroscedastic_compact	35	20261253	partial_spearman	0.16228941710657668	0.042666666666666665	0.667566219221484	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	35	20261253	spline_score_residual_spearman	0.12958043803575026	0.02	0.4574263635951877	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	36	20261254	score_residual_spearman	0.10644616997607555	0.026	0.48469278251706516	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	36	20261254	pearson_of_OLS_residuals	0.10792650436175025			association comparator only
+heteroscedastic_compact	36	20261254	partial_spearman	0.16907176280175934	0.04066666666666666	0.6219383475157922	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	36	20261254	spline_score_residual_spearman	0.09580731724769657	0.02266666666666667	0.40382482323273483	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	37	20261255	score_residual_spearman	0.13439950151088956	0.024	0.5959685443007683	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	37	20261255	pearson_of_OLS_residuals	0.15155899954879606			association comparator only
+heteroscedastic_compact	37	20261255	partial_spearman	0.18967162495826512	0.04133333333333333	0.7357430416345724	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	37	20261255	spline_score_residual_spearman	0.1375678798079466	0.019333333333333334	0.4451570232647242	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	38	20261256	score_residual_spearman	0.141141403173957	0.024	0.5325356292912296	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	38	20261256	pearson_of_OLS_residuals	0.18188611181113434			association comparator only
+heteroscedastic_compact	38	20261256	partial_spearman	0.1800201531034417	0.04666666666666667	0.7131007093384923	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	38	20261256	spline_score_residual_spearman	0.15659580648702512	0.023333333333333334	0.4573794644165582	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	39	20261257	score_residual_spearman	0.10497713110094715	0.028666666666666667	0.48741195074727933	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	39	20261257	pearson_of_OLS_residuals	0.07918114647419842			association comparator only
+heteroscedastic_compact	39	20261257	partial_spearman	0.14314148049837697	0.04133333333333333	0.6456036766890718	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_compact	39	20261257	spline_score_residual_spearman	0.09485089015595119	0.03	0.3911278555887666	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	0	20261218	score_residual_spearman	0.10543847886154617	0.012666666666666666	0.5556482281499673	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	0	20261218	pearson_of_OLS_residuals	0.09017418529042821			association comparator only
+heteroscedastic_dispersed	0	20261218	partial_spearman	0.13625798505524953	0.035333333333333335	0.5627789626955148	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	0	20261218	spline_score_residual_spearman	0.1074158130736947	0.014666666666666666	0.5554492977294484	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	1	20261219	score_residual_spearman	0.13360128604501603	0.027333333333333334	0.5423195132441394	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	1	20261219	pearson_of_OLS_residuals	0.11433888287977585			association comparator only
+heteroscedastic_dispersed	1	20261219	partial_spearman	0.17055439249277815	0.034	0.5762866635732816	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	1	20261219	spline_score_residual_spearman	0.1359241955218647	0.028666666666666667	0.5321797785659492	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	2	20261220	score_residual_spearman	0.095692600752267	0.02666666666666667	0.590741077982506	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	2	20261220	pearson_of_OLS_residuals	0.06289326263169695			association comparator only
+heteroscedastic_dispersed	2	20261220	partial_spearman	0.13258121435667097	0.032	0.6971913227594863	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	2	20261220	spline_score_residual_spearman	0.09809319204141868	0.026	0.5921213734875622	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	3	20261221	score_residual_spearman	0.121409412181961	0.023333333333333334	0.5131274284903315	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	3	20261221	pearson_of_OLS_residuals	0.12549418338377555			association comparator only
+heteroscedastic_dispersed	3	20261221	partial_spearman	0.172538223766611	0.03933333333333333	0.6535001393694118	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	3	20261221	spline_score_residual_spearman	0.11958569581586481	0.024	0.5087852835823754	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	4	20261222	score_residual_spearman	0.08375414922406632	0.02266666666666667	0.6340646385726981	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	4	20261222	pearson_of_OLS_residuals	0.08730608524194727			association comparator only
+heteroscedastic_dispersed	4	20261222	partial_spearman	0.13263647748418514	0.032	0.6617429944004534	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	4	20261222	spline_score_residual_spearman	0.08274912833294593	0.024	0.6289762563054493	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	5	20261223	score_residual_spearman	0.1381879014168451	0.030666666666666665	0.4884513508941077	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	5	20261223	pearson_of_OLS_residuals	0.09260742862471996			association comparator only
+heteroscedastic_dispersed	5	20261223	partial_spearman	0.1654422851219693	0.036	0.6342645482574023	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	5	20261223	spline_score_residual_spearman	0.13799753688779418	0.029333333333333333	0.4778746074290895	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	6	20261224	score_residual_spearman	0.16031092991596887	0.018666666666666668	0.549510914566764	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	6	20261224	pearson_of_OLS_residuals	0.15609439979108636			association comparator only
+heteroscedastic_dispersed	6	20261224	partial_spearman	0.18497774586060559	0.03333333333333333	0.6332265255205958	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	6	20261224	spline_score_residual_spearman	0.16283040125795614	0.018666666666666668	0.5427748241296152	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	7	20261225	score_residual_spearman	0.12296974354210825	0.024666666666666667	0.5474431824923577	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	7	20261225	pearson_of_OLS_residuals	0.10621294674135134			association comparator only
+heteroscedastic_dispersed	7	20261225	partial_spearman	0.18467077445702443	0.036	0.6691592680668232	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	7	20261225	spline_score_residual_spearman	0.12036695482975772	0.024	0.5449166827658398	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	8	20261226	score_residual_spearman	0.12597780176791193	0.017333333333333333	0.5533403277091147	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	8	20261226	pearson_of_OLS_residuals	0.12380165839797845			association comparator only
+heteroscedastic_dispersed	8	20261226	partial_spearman	0.16447146947882232	0.035333333333333335	0.675291189198284	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	8	20261226	spline_score_residual_spearman	0.12402766045673799	0.016	0.5527514757899803	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	9	20261227	score_residual_spearman	0.13614187384083284	0.019333333333333334	0.5506140799053503	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	9	20261227	pearson_of_OLS_residuals	0.0771552184760568			association comparator only
+heteroscedastic_dispersed	9	20261227	partial_spearman	0.1753189756795611	0.034666666666666665	0.6544569957407456	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	9	20261227	spline_score_residual_spearman	0.13791445773975902	0.018	0.5522154484119997	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	10	20261228	score_residual_spearman	0.09840385529060235	0.028	0.6011029026680843	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	10	20261228	pearson_of_OLS_residuals	0.09457879051654264			association comparator only
+heteroscedastic_dispersed	10	20261228	partial_spearman	0.14081059799403112	0.04133333333333333	0.670161525091411	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	10	20261228	spline_score_residual_spearman	0.10210342671263412	0.025333333333333333	0.6015618481577897	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	11	20261229	score_residual_spearman	0.13393472263765452	0.025333333333333333	0.49407033880816875	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	11	20261229	pearson_of_OLS_residuals	0.148716620356529			association comparator only
+heteroscedastic_dispersed	11	20261229	partial_spearman	0.17336944759072037	0.030666666666666665	0.6202264071781849	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	11	20261229	spline_score_residual_spearman	0.1325126917834186	0.024666666666666667	0.48293973360520204	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	12	20261230	score_residual_spearman	0.12247309265470785	0.024666666666666667	0.48356294938047495	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	12	20261230	pearson_of_OLS_residuals	0.09705546021265546			association comparator only
+heteroscedastic_dispersed	12	20261230	partial_spearman	0.16417296008716029	0.04	0.6088542970572991	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	12	20261230	spline_score_residual_spearman	0.12205271913454185	0.02666666666666667	0.4741247118199761	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	13	20261231	score_residual_spearman	0.12318346452598425	0.025333333333333333	0.4650434814922454	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	13	20261231	pearson_of_OLS_residuals	0.10839226847372203			association comparator only
+heteroscedastic_dispersed	13	20261231	partial_spearman	0.17271281360719434	0.03333333333333333	0.5448068283108155	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	13	20261231	spline_score_residual_spearman	0.12027457789981241	0.026	0.4733202690965981	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	14	20261232	score_residual_spearman	0.11968833408370405	0.015333333333333332	0.5550022768697612	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	14	20261232	pearson_of_OLS_residuals	0.13403045982499687			association comparator only
+heteroscedastic_dispersed	14	20261232	partial_spearman	0.16838815447531247	0.034	0.6469482142159125	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	14	20261232	spline_score_residual_spearman	0.1202070365364607	0.016666666666666666	0.5552185917882743	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	15	20261233	score_residual_spearman	0.09453484023770677	0.016666666666666666	0.5161720893183213	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	15	20261233	pearson_of_OLS_residuals	0.047958193668015986			association comparator only
+heteroscedastic_dispersed	15	20261233	partial_spearman	0.14520377440859478	0.037333333333333336	0.6254648482826055	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	15	20261233	spline_score_residual_spearman	0.09631822591921153	0.018	0.5077038644363445	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	16	20261234	score_residual_spearman	0.18037200905422626	0.018666666666666668	0.523475903104625	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	16	20261234	pearson_of_OLS_residuals	0.20112956653929848			association comparator only
+heteroscedastic_dispersed	16	20261234	partial_spearman	0.2065870431796523	0.034	0.5402364913954872	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	16	20261234	spline_score_residual_spearman	0.17994013686228305	0.019333333333333334	0.5193913108198527	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	17	20261235	score_residual_spearman	0.1208104145824065	0.029333333333333333	0.5273050740304173	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	17	20261235	pearson_of_OLS_residuals	0.11860387536184883			association comparator only
+heteroscedastic_dispersed	17	20261235	partial_spearman	0.15869661898249546	0.03266666666666666	0.6230967398184447	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	17	20261235	spline_score_residual_spearman	0.12152166112073828	0.030666666666666665	0.5264765637200592	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	18	20261236	score_residual_spearman	0.12695135953393757	0.02	0.5310159243677904	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	18	20261236	pearson_of_OLS_residuals	0.1570119195556849			association comparator only
+heteroscedastic_dispersed	18	20261236	partial_spearman	0.16628289027884532	0.037333333333333336	0.5729956168743786	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	18	20261236	spline_score_residual_spearman	0.12697298443243754	0.018666666666666668	0.5295335969319062	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	19	20261237	score_residual_spearman	0.1187030216457874	0.020666666666666667	0.5137755809632715	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	19	20261237	pearson_of_OLS_residuals	0.12607564655779926			association comparator only
+heteroscedastic_dispersed	19	20261237	partial_spearman	0.15951872754471508	0.034666666666666665	0.6175364528336037	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	19	20261237	spline_score_residual_spearman	0.12250833178148081	0.020666666666666667	0.5118809484550524	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	20	20261238	score_residual_spearman	0.1434386486393994	0.028	0.5806707734636455	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	20	20261238	pearson_of_OLS_residuals	0.11014701023940503			association comparator only
+heteroscedastic_dispersed	20	20261238	partial_spearman	0.17612605074756657	0.034	0.6668699969590036	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	20	20261238	spline_score_residual_spearman	0.14313747872776833	0.028	0.5708649635607268	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	21	20261239	score_residual_spearman	0.11923347165932074	0.022	0.47085030334147804	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	21	20261239	pearson_of_OLS_residuals	0.13430260003224628			association comparator only
+heteroscedastic_dispersed	21	20261239	partial_spearman	0.17329307072629568	0.036	0.5947132219952783	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	21	20261239	spline_score_residual_spearman	0.11920342364596608	0.018666666666666668	0.46412302821926427	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	22	20261240	score_residual_spearman	0.1261329022812899	0.015333333333333332	0.49114612293459	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	22	20261240	pearson_of_OLS_residuals	0.15759824976535594			association comparator only
+heteroscedastic_dispersed	22	20261240	partial_spearman	0.18890267057927992	0.03933333333333333	0.5875792747108478	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	22	20261240	spline_score_residual_spearman	0.1248553870468387	0.017333333333333333	0.4948297900923827	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	23	20261241	score_residual_spearman	0.13261655671846967	0.022	0.5601895926549194	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	23	20261241	pearson_of_OLS_residuals	0.14035156547400035			association comparator only
+heteroscedastic_dispersed	23	20261241	partial_spearman	0.16177804969393797	0.04133333333333333	0.6224884913440963	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	23	20261241	spline_score_residual_spearman	0.12096128042723577	0.02	0.5715482512601515	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	24	20261242	score_residual_spearman	0.11331955258646782	0.015333333333333332	0.4820654022333412	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	24	20261242	pearson_of_OLS_residuals	0.1772045548105918			association comparator only
+heteroscedastic_dispersed	24	20261242	partial_spearman	0.1919970892957693	0.034666666666666665	0.5419235187554413	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	24	20261242	spline_score_residual_spearman	0.10730154457846426	0.014	0.47076736711922545	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	25	20261243	score_residual_spearman	0.16437414238850775	0.014666666666666666	0.5728737921876949	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	25	20261243	pearson_of_OLS_residuals	0.17349402931026747			association comparator only
+heteroscedastic_dispersed	25	20261243	partial_spearman	0.1852176155960694	0.034666666666666665	0.7116798865146678	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	25	20261243	spline_score_residual_spearman	0.15471966698651868	0.014	0.5711539911013532	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	26	20261244	score_residual_spearman	0.09846464109539606	0.024	0.5445314993982259	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	26	20261244	pearson_of_OLS_residuals	0.06125817640074749			association comparator only
+heteroscedastic_dispersed	26	20261244	partial_spearman	0.12316547463588694	0.035333333333333335	0.5987476375658604	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	26	20261244	spline_score_residual_spearman	0.10235963660428295	0.025333333333333333	0.5476709769887792	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	27	20261245	score_residual_spearman	0.14916611785160794	0.02	0.5237481334899551	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	27	20261245	pearson_of_OLS_residuals	0.15179888703861957			association comparator only
+heteroscedastic_dispersed	27	20261245	partial_spearman	0.20460483227675494	0.037333333333333336	0.6296635171050473	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	27	20261245	spline_score_residual_spearman	0.1517385669949187	0.022	0.519033863266456	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	28	20261246	score_residual_spearman	0.12467199852088826	0.021333333333333333	0.5365043257682706	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	28	20261246	pearson_of_OLS_residuals	0.15967189149833708			association comparator only
+heteroscedastic_dispersed	28	20261246	partial_spearman	0.18514389538134998	0.03666666666666667	0.617897604415506	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	28	20261246	spline_score_residual_spearman	0.12505230802324802	0.020666666666666667	0.5222445728157254	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	29	20261247	score_residual_spearman	0.1411124360499716	0.02666666666666667	0.4816213273181364	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	29	20261247	pearson_of_OLS_residuals	0.09312278247391247			association comparator only
+heteroscedastic_dispersed	29	20261247	partial_spearman	0.14105272307663616	0.042666666666666665	0.5388721862352596	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	29	20261247	spline_score_residual_spearman	0.14297286354349492	0.027333333333333334	0.4807140988829587	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	30	20261248	score_residual_spearman	0.12060209448981979	0.025333333333333333	0.5988845525984549	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	30	20261248	pearson_of_OLS_residuals	0.09128926022172604			association comparator only
+heteroscedastic_dispersed	30	20261248	partial_spearman	0.17041739847415496	0.034	0.6696662180678313	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	30	20261248	spline_score_residual_spearman	0.11967512518894453	0.024666666666666667	0.5961392561800806	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	31	20261249	score_residual_spearman	0.12442869174608522	0.019333333333333334	0.5061428985128353	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	31	20261249	pearson_of_OLS_residuals	0.0798327005901515			association comparator only
+heteroscedastic_dispersed	31	20261249	partial_spearman	0.12062695448198152	0.030666666666666665	0.6334938209163533	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	31	20261249	spline_score_residual_spearman	0.12083935681749193	0.018	0.5206526658404521	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	32	20261250	score_residual_spearman	0.10275751055889361	0.018666666666666668	0.5973498825959933	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	32	20261250	pearson_of_OLS_residuals	0.0880763934341757			association comparator only
+heteroscedastic_dispersed	32	20261250	partial_spearman	0.16116910795440945	0.032	0.6532669405128178	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	32	20261250	spline_score_residual_spearman	0.10015376184611638	0.021333333333333333	0.608596337240038	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	33	20261251	score_residual_spearman	0.11334350993044888	0.018666666666666668	0.5451026875803673	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	33	20261251	pearson_of_OLS_residuals	0.12001544794032071			association comparator only
+heteroscedastic_dispersed	33	20261251	partial_spearman	0.13644604066455773	0.03933333333333333	0.5901813193729837	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	33	20261251	spline_score_residual_spearman	0.11451460022871122	0.017333333333333333	0.5408907048800178	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	34	20261252	score_residual_spearman	0.11738912950627979	0.02266666666666667	0.5408241893969755	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	34	20261252	pearson_of_OLS_residuals	0.12403441428768659			association comparator only
+heteroscedastic_dispersed	34	20261252	partial_spearman	0.19093896128480872	0.03933333333333333	0.575593411852199	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	34	20261252	spline_score_residual_spearman	0.11829618768719455	0.022	0.5518684150880248	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	35	20261253	score_residual_spearman	0.09089214706317648	0.025333333333333333	0.5764488283767013	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	35	20261253	pearson_of_OLS_residuals	0.07790994644196544			association comparator only
+heteroscedastic_dispersed	35	20261253	partial_spearman	0.1580578699263764	0.03333333333333333	0.6843322547387091	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	35	20261253	spline_score_residual_spearman	0.09520564586917594	0.02666666666666667	0.575460374455149	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	36	20261254	score_residual_spearman	0.11889429639746509	0.023333333333333334	0.5695558197085693	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	36	20261254	pearson_of_OLS_residuals	0.10078370950259204			association comparator only
+heteroscedastic_dispersed	36	20261254	partial_spearman	0.16503907741718563	0.042	0.7220048889204623	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	36	20261254	spline_score_residual_spearman	0.11921562276249902	0.023333333333333334	0.5673085783230212	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	37	20261255	score_residual_spearman	0.14165215184540084	0.012666666666666666	0.5211702459608829	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	37	20261255	pearson_of_OLS_residuals	0.15182773734353905			association comparator only
+heteroscedastic_dispersed	37	20261255	partial_spearman	0.19155731817733768	0.03333333333333333	0.5810451275462606	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	37	20261255	spline_score_residual_spearman	0.14639643839841707	0.018666666666666668	0.512180619327885	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	38	20261256	score_residual_spearman	0.16277381812169694	0.028666666666666667	0.47156248900225783	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	38	20261256	pearson_of_OLS_residuals	0.14692502379926253			association comparator only
+heteroscedastic_dispersed	38	20261256	partial_spearman	0.19565407499937656	0.038	0.6368738844283118	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	38	20261256	spline_score_residual_spearman	0.16388706661647404	0.028666666666666667	0.47175159201112166	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	39	20261257	score_residual_spearman	0.13972086565371808	0.026	0.5352018718512359	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	39	20261257	pearson_of_OLS_residuals	0.13158867204490768			association comparator only
+heteroscedastic_dispersed	39	20261257	partial_spearman	0.14737422565439012	0.034	0.5699811108864224	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
+heteroscedastic_dispersed	39	20261257	spline_score_residual_spearman	0.14136867083052038	0.026	0.5288037048700058	generator-specific descriptive sensitivity; no nominal false-positive-rate claim
